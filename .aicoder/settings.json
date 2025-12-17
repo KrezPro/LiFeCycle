@@ -1,0 +1,9 @@
+{
+  "project_name": "myproject",
+  "ignore_patterns": [
+    ".git",
+    ".aicoder"
+  ],
+  "context_focus": [],
+  "max_file_size_kb": 100
+}
